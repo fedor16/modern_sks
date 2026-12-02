@@ -1,3 +1,4 @@
+```mermaid
 graph TD
     %% Уровень ядра
     ISP((Интернет)) --> R[Маршрутизатор MikroTik<br/>4 этаж]
@@ -53,3 +54,4 @@ graph TD
     class R router;
     class SW4_1,SW4_2,SW3_1,SW3_2,SW2_1,SW2_2 switch;
     class PP4,PP3,PP2 panel;
+```
